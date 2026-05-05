@@ -1,0 +1,13 @@
+pluginManagement {
+    repositories {
+        maven {
+            url = 'http://10.251.55.2:2081/repository/gradle-plugins/'
+            allowInsecureProtocol = true
+            credentials {
+                username "developer"
+                password "developer"
+            }
+        }
+    }
+}
+rootProject.name = 'dbviewer'
